@@ -13,7 +13,7 @@
 ![Mode](https://img.shields.io/badge/mode-solo-68788a?style=flat-square)
 [![Downloads](https://img.shields.io/github/downloads/BobbySunshine/GTA6-LIVE-MAP-Releases/total?style=flat-square&label=t%C3%A9l%C3%A9chargements)](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases)
 
-[**⬇ Télécharger le Setup Windows**](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases/download/v0.5.0-preview.34/GTA6LiveMap-Setup-0.5.0-preview.34-local.exe) · [Dernière release](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases/latest) · [Toutes les versions](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases) · [Signaler un bug](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/issues/new)
+[**⬇ Télécharger le Setup Windows**](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases/download/v0.5.0-preview.36/GTA6LiveMap-Setup-0.5.0-preview.36-local.exe) · [Dernière release](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases/latest) · [Toutes les versions](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases) · [Signaler un bug](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/issues/new)
 
 *Application communautaire indépendante. Aucun compte externe requis. Vos données restent sur votre PC.*
 
