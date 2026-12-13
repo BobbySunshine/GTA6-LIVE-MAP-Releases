@@ -6,7 +6,7 @@ Ce dépôt est réservé à la distribution des versions et au canal de mises à
 
 ## Téléchargement
 
-La première préversion est en préparation : **v0.5.0 · build 22**, en cours de validation. Aucun installeur n'est encore publié. Une fois validés, les fichiers seront disponibles dans [Releases](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases).
+La première préversion est en préparation : **v0.5.0 · build 23**, en cours de validation. Aucun installeur n'est encore publié. Une fois validés, les fichiers seront disponibles dans [Releases](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases).
 
 ## Fonctionnement
 
@@ -17,4 +17,4 @@ La première préversion est en préparation : **v0.5.0 · build 22**, en cours 
 
 Windows 10 22H2 ou 11 x64 et navigateur moderne. Le jeu et son runtime compatible ne sont pas fournis. Le canal HTTPS utilisera un manifeste signé (`stable.json`) et des empreintes SHA-256. Internet est nécessaire uniquement pour les mises à jour.
 
-Projet communautaire indépendant, sans affiliation avec Rockstar Games. Crédits cartographiques : GTADB et contributeurs, Open GTA 6 Map, CC BY 4.0. Les ressources et marques restent la propriété de leurs titulaires.
+Compagnon développé par PhX. Projet communautaire indépendant, sans affiliation avec Rockstar Games. Crédits cartographiques : GTADB et contributeurs, Open GTA 6 Map, CC BY 4.0. Les ressources et marques restent la propriété de leurs titulaires.
