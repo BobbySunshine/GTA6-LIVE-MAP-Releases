@@ -12,7 +12,7 @@ La première préversion, **v0.5.0 · build 20**, est en préparation. Aucun ins
 
 - Carte locale interactive et GPS natif avec un runtime de jeu compatible.
 - Accès mobile par QR code sur le réseau privé du PC.
-- Compagnon autonome, sans NAS ni compte externe.
+- Compagnon autonome hébergé sur le PC, sans compte externe.
 - Recherche des mises à jour depuis l'icône de rafraîchissement du launcher.
 
 Windows 10 22H2 ou 11 x64 et navigateur moderne. Le jeu et son runtime compatible ne sont pas fournis. Le canal HTTPS utilisera un manifeste signé (`stable.json`) et des empreintes SHA-256. Internet est nécessaire uniquement pour les mises à jour.
