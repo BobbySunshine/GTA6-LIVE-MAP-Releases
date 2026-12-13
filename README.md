@@ -6,12 +6,12 @@ Ce dépôt est réservé à la distribution des versions et au canal de mises à
 
 ## Téléchargement
 
-La première préversion, **v0.5.0 · build 20**, est en préparation. Aucun installeur n'est encore publié. Une fois validés, les fichiers seront disponibles dans [Releases](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases).
+La première préversion est en préparation : **v0.5.0 · build 21**, en cours de validation. Aucun installeur n'est encore publié. Une fois validés, les fichiers seront disponibles dans [Releases](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases).
 
 ## Fonctionnement
 
 - Carte locale interactive et GPS natif avec un runtime de jeu compatible.
-- Accès mobile par QR code sur le réseau privé du PC.
+- Accès mobile par QR code sur le réseau privé du PC. Le Setup en cours de validation propose une autorisation facultative limitée au serveur dédié, au TCP 8788 et au sous-réseau local privé.
 - Compagnon autonome hébergé sur le PC, sans compte externe.
 - Recherche des mises à jour depuis l'icône de rafraîchissement du launcher.
 
