@@ -6,7 +6,7 @@ Ce dépôt est réservé à la distribution des versions et au canal de mises à
 
 ## Téléchargement
 
-La première préversion est en préparation : **v0.5.0 · build 23**, en cours de validation. Aucun installeur n'est encore publié. Une fois validés, les fichiers seront disponibles dans [Releases](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases).
+La première préversion est en préparation : **v0.5.0 · build 24**, interface validée, canal de mises à jour en cours de validation. Aucun installeur n'est encore publié. Une fois validés, les fichiers seront disponibles dans [Releases](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases).
 
 ## Fonctionnement
 
