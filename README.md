@@ -6,7 +6,7 @@
 
 **Compagnon Windows pour GTA VI en mode solo, développé par PhX.**
 
-[![Version](https://img.shields.io/badge/version-0.5.0%20%7C%20build%2034-24b9e8?style=flat-square)](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases/latest)
+[![Version](https://img.shields.io/badge/version-0.5.0%20%7C%20build%2036-24b9e8?style=flat-square)](https://github.com/BobbySunshine/GTA6-LIVE-MAP-Releases/releases/latest)
 ![Statut](https://img.shields.io/badge/statut-b%C3%AAta-f0ad4e?style=flat-square)
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4?style=flat-square)
 ![Vodka](https://img.shields.io/badge/VODKA-ad61e45-35a66f?style=flat-square)
