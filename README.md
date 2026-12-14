@@ -45,6 +45,15 @@ Le compagnon héberge lui-même sa carte et son service GPS. Il ne nécessite ni
 - Navigation bidirectionnelle : sélection d'un point d'intérêt depuis la carte, pose du waypoint dans le jeu, confirmation et annulation de la destination.
 - Détection des données périmées, du jeu absent ou des modules GPS indisponibles. Aucune position fictive n'est utilisée pour simuler un signal LIVE.
 
+### 👤 Portraits automatiques (build 40)
+
+- Portraits authentiques de Jason et Lucia, récupérés automatiquement depuis le jeu et affichés dans le volet.
+- Actualisation lorsque le jeu régénère le portrait : changements de tenue en cabine et passage chez le coiffeur validés en jeu.
+- Pixels et transparence conservés, images privées enregistrées sur le PC. Aucune capture personnelle n'est incluse dans le Setup.
+- Les accessoires modifiés depuis la roue peuvent attendre la prochaine régénération du portrait par le jeu.
+
+La compatibilité de référence est VODKA ad61e45 / profil VISE 1.0.2.1 ; les autres runners restent à valider.
+
 ### 🚘 Tableau de bord véhicule (build 37 et suivants)
 
 - Identification du véhicule par son identifiant natif 64 bits, avec un catalogue VISE de 329 modèles.
@@ -72,7 +81,7 @@ La reconnexion mobile, introduite au build 33, est conservée dans les versions 
 - Launcher natif compact, QR code minimaliste et intégration dans la zone de notification.
 - Ouverture de la carte dans le navigateur par défaut.
 - Serveur local dédié et runtime Python embarqué.
-- Setup avec gestionnaire de prérequis, contrôle des dépendances, de l'atlas, du serveur et des trois modules GPS.
+- Setup avec gestionnaire de prérequis, contrôle des dépendances, de l'atlas, du serveur, des trois modules GPS et du module portraits.
 - Détection des dossiers VODKA/LARP dans les emplacements connus, même sans VISE.
 - Vérification et installation automatiques des prérequis manquants (depuis le build 35), sans confirmation VISE supplémentaire, avec contrôle SHA-256. Confirmation et sauvegarde en cas de remplacement d'un fichier existant différent.
 - Aucun Python, Git, Visual Studio ou pip à installer séparément sur le PC utilisateur.
@@ -113,10 +122,10 @@ Pour une première installation, télécharger le **Setup EXE de la dernière re
 1. Vérifier que le jeu et le runner VODKA sont déjà installés et fonctionnels. Il n'est pas nécessaire d'installer VISE au préalable.
 2. Enregistrer sa partie puis fermer le jeu pour la première installation.
 3. Exécuter le Setup de GTA VI LIVE MAP.
-4. Confirmer le dossier du runner détecté ou sélectionner le dossier contenant vodka.exe ou larp.exe si nécessaire.
+4. Si plusieurs launchers sont détectés, choisir celui utilisé pour jouer : son chemin est prérempli. Confirmer le dossier contenant vodka.exe ou larp.exe, ou parcourir vers un autre dossier si nécessaire.
 5. Le clic normal sur Installer déclenche automatiquement le contrôle et l'installation des prérequis manquants. Une connexion Internet est requise si VISE est absent et non disponible en cache. Une confirmation reste possible en cas de conflit avec un fichier existant.
-6. Le Setup vérifie et installe les trois modules GPS nécessaires. Les fichiers existants différents sont sauvegardés avant remplacement avec accord.
-7. Autoriser, si souhaité, l'accès mobile sur le réseau privé via l'option du pare-feu.
+6. Le Setup vérifie et installe les trois modules GPS et le quatrième module dédié aux portraits. Les fichiers existants différents sont sauvegardés avant remplacement avec accord.
+7. Autoriser, si souhaité, l'accès mobile sur le réseau privé via l'option du pare-feu. Son application déclenche une demande d'élévation Windows (UAC).
 8. Terminer l'installation et lancer GTA VI LIVE MAP.
 
 Le dossier proposé avec Americas Launcher et VODKA est généralement :
@@ -169,6 +178,8 @@ Pour les mises à jour compatibles :
 5. La connexion au jeu reprend sans nécessiter de quitter GTA VI lorsque les composants GPS restent inchangés.
 
 En cas d'incompatibilité du patch, le Setup complet reste disponible. Les changements de modules GPS nécessitent de fermer le jeu et de suivre l'installation guidée. Le rollback des fichiers modifiés est prévu en cas d'échec géré ; une coupure brutale peut nécessiter une réparation.
+
+**Migration vers le build 40 : Setup complet obligatoire, avec le jeu fermé**, y compris depuis 38 ou 39. Cette version ajoute le module portraits ; aucun patch différentiel ni installation pendant la partie n'est proposé pour cette migration. Le Setup conserve le runner et son cache de shaders.
 
 ### Exemple : build 32 → 33
 
@@ -228,6 +239,7 @@ La [dernière release publique](https://github.com/BobbySunshine/GTA6-LIVE-MAP-R
 
 | Build | Évolution |
 | :--- | :--- |
+| **40** | Portraits automatiques Jason/Lucia, changements de tenue et coiffure validés ; choix du launcher et élévation du pare-feu. Setup complet requis. |
 | **38** | Icône marcheur et volet véhicule simplifié, sans changement natif par rapport au 37. |
 | **37** | Sonde de télémétrie véhicule, catalogue de modèles, carburant, moteur, carrosserie. |
 | **36** | Patches différentiels générés automatiquement, choix multi-base. |
@@ -264,7 +276,7 @@ Ne jamais joindre de QR code d'association, cookie, clé privée, sauvegarde per
 - [x] Mises à jour silencieuses et différentielles.
 - [x] Reconnexion mobile persistante (validation terrain en cours).
 - [x] Télémétrie véhicule et jauges (implémentées à partir du build 37).
-- [ ] Portraits dynamiques authentiques de Jason et Lucia, générés par le jeu, selon leur apparence actuelle.
+- [x] Portraits dynamiques authentiques de Jason et Lucia, générés par le jeu (build 40 ; tenue et coiffure validées sur la configuration de référence).
 - [ ] Élargissement de la matrice de compatibilité des runners.
 - [ ] Tests sur des configurations et appareils supplémentaires.
 - [ ] Synchronisation automatique de la progression du joueur, lorsque les données nécessaires peuvent être lues de manière fiable.
